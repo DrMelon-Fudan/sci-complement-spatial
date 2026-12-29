@@ -1,0 +1,14 @@
+Series	Material	Use in this study	Interpretation
+GSE162610	Mouse spinal injury, single cells	4 discovery libraries, 2 with replicated condition	One replicated day-1 condition (Milich et al., 2021; Milich et al., 2025)
+GSE234774	Mouse injury atlas, nuclei and spatial sections	12 discovery libraries (11 matched), 28 additional libraries and 36 epicenter sections	Overlapping atlas framework across modalities and sets (Skinnider et al., 2024)
+GSE312880	Mouse spinal injury, nuclei	2 discovery libraries	State summaries only. Related to GSE312910 (McCallum et al., 2026)
+GSE350924	Mouse spinal injury, nuclei	6 matched day-7 libraries	Separate Gsx1 and GFP strata
+GSE277396	Mouse spinal lipid-sorted cells	BODIPY-positive and negative gates at days 3 and 7	One library per gate and day
+GSE241628	Mouse spinal Aldh1l1 RiboTag	37 nominal pairs. Main series uses 28 female pairs. Eight male pairs and one sex-discordant pair examined separately	Ribosome-associated astrocyte RNA (O'Shea et al., 2024)
+GSE256397	Mouse spinal spatial series	22,644 quality-filtered spots, 22,632 in the additional neighborhood analysis, through 72 h	Whole-region candidate and astrocyte-enriched comparisons (Wang et al., 2024)
+GSE312910	Mouse spinal spatial series	15,800 spots after quality control in spared tissue	Independent of the epicenter spatial series. Related to GSE312880 (McCallum et al., 2026)
+GSE286467	Mouse spinal nuclei after peripheral nerve injury	Gpr37l1 deletion by injury, 4 libraries	Sparse C3. Treatment annotations conflict for GSM8728191 and GSM8728192 (Xu et al., 2025)
+GSE318392	Mouse cortical astrocytes	IKK2 activation, 4 vs 5 libraries	Inflammatory regulation outside SCI (Yang et al., 2026)
+GSE276182	Mouse astrocytes after brain injury	Day-3 IKK2 activation vs injured wild type	Existing gene-level contrasts (Hein et al., 2026)
+GSE182308	Human iPSC-derived astrocytes	Published CRISPRi by cytokine stimulation coefficients	Published Supplementary Table 6 (Leng et al., 2022)
+GSE195783	Mouse T10 right lateral hemisection, Visium	Four capture areas at days 7 and 28, 7,405 spots on 16 major islands, 7/8 and 4/8 eligible. Published selection of 7 and 6 sections unmapped	External comparison of reconstructed islands. Previously analyzed by the source authors for candidate nomination (Gong et al., 2023)

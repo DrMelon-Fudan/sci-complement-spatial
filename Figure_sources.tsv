@@ -1,0 +1,198 @@
+figure	description	source_from_project_root	rows	drawing_script
+1	Complement RNA at the mouse spinal lesion border	tables/tissue.tsv	23456	src/r10maps.py
+1	Complement RNA at the mouse spinal lesion border	external/results/GSE195783_spots.tsv	7514	src/r10maps.py
+1	Complement RNA at the mouse spinal lesion border	external/results/mask_summary.tsv	32	src/r10maps.py
+1	Complement RNA at the mouse spinal lesion border	tables/r9/map_scores.tsv	28472	src/r10maps.py
+1	Complement RNA at the mouse spinal lesion border	tables/r10/c4map.tsv	28472	src/r10maps.py
+1	Complement RNA at the mouse spinal lesion border	tables/r10/coenrichment.tsv	4	src/r10maps.py
+2	Changes in border enrichment from day 7 to later sampling	tables/r10/rule_groups.tsv	13376	src/r10second.py
+2	Changes in border enrichment from day 7 to later sampling	tables/r10/regions.tsv	240	src/r10second.py
+2	Changes in border enrichment from day 7 to later sampling	tables/r10/rules.tsv	2622	src/r10second.py
+2	Changes in border enrichment from day 7 to later sampling	tables/r10/models.tsv	864	src/r10second.py
+3	Image-based axial localization in the crush sections before and after RNA core exclusion	tables/r6/image_points.tsv	33415	src/r6fig.py
+3	Image-based axial localization in the crush sections before and after RNA core exclusion	tables/r6/image_locations.tsv	108	src/r6fig.py
+3	Image-based axial localization in the crush sections before and after RNA core exclusion	data/r6/photo.tsv	33941	src/r6fig.py
+3	Image-based axial localization in the crush sections before and after RNA core exclusion	tables/r7/flank_reanalysis.tsv	48	src/r6fig.py
+3	Image-based axial localization in the crush sections before and after RNA core exclusion	tables/r8/c1q_axial.tsv	24	src/r6fig.py
+4	Cellular context and regional changes in complement RNA	tables/r9/IP_time.tsv	30	src/r10fig.py
+4	Cellular context and regional changes in complement RNA	tables/r9/fraction_summary.tsv	6	src/r10fig.py
+4	Cellular context and regional changes in complement RNA	tables/r10/rules.tsv	2622	src/r10fig.py
+4	Cellular context and regional changes in complement RNA	tables/r10/models.tsv	864	src/r10fig.py
+5	How the outer reference changes the comparison of complement transcripts	tables/r10/rules.tsv	2622	src/r10fig.py
+5	How the outer reference changes the comparison of complement transcripts	tables/r10/models.tsv	864	src/r10fig.py
+5	How the outer reference changes the comparison of complement transcripts	tables/r8/profiles.tsv	6496	src/r10parts.py
+6	Regional changes under alternative marker selections	tables/r10/gate_split.tsv	608	src/r10fig.py
+6	Regional changes under alternative marker selections	tables/r10/matched_results.tsv	228	src/r10fig.py
+6	Regional changes under alternative marker selections	tables/r10/matched_direct.tsv	76	src/r10fig.py
+S1	Study composition, graph structure and lipid-gate sensitivity	data/atlas/map_mac.tsv	7930	src/supp.py
+S1	Study composition, graph structure and lipid-gate sensitivity	data/atlas/state_r.tsv	144	src/supp.py
+S1	Study composition, graph structure and lipid-gate sensitivity	data/atlas/foam.tsv	36	src/supp.py
+S1	Study composition, graph structure and lipid-gate sensitivity	data/atlas/bodipy_genes.tsv	72	src/supp.py
+S1	Study composition, graph structure and lipid-gate sensitivity	tables/umap_study.tsv	640	src/supp.py
+S2	Astrocyte fraction enrichment and robustness of library associations	tables/ribopairs.tsv	84	src/supp.py
+S2	Astrocyte fraction enrichment and robustness of library associations	tables/state_leave.tsv	24	src/supp.py
+S2	Astrocyte fraction enrichment and robustness of library associations	data/atlas/time.tsv	168	src/supp.py
+S3	Transcriptomic lesion masks across all injured epicenter sections	tables/tissue.tsv	23456	src/supp.py
+S3	Transcriptomic lesion masks across all injured epicenter sections	data/local/mask.tsv	36	src/supp.py
+S4	Hemisection arrays and eligibility for regional analysis	external/results/GSE195783_spots.tsv	7514	src/extra.py
+S4	Hemisection arrays and eligibility for regional analysis	external/results/GSE195783_regions.tsv	4	src/extra.py
+S4	Hemisection arrays and eligibility for regional analysis	external/results/GSE195783_flow.tsv	4	src/extra.py
+S4	Hemisection arrays and eligibility for regional analysis	external/results/GSE195783_qc_archives.tsv	4	src/extra.py
+S5	Time contrasts and nearest-ring associations across border definitions	external/results/time_by_mask.tsv	16	src/extra.py
+S5	Time contrasts and nearest-ring associations across border definitions	external/results/mask_summary.tsv	32	src/extra.py
+S5	Time contrasts and nearest-ring associations across border definitions	external/results/mask_sections.tsv	320	src/extra.py
+S6	Which associations are sensitive to cell-marker adjustment?	external/results/robust_means.tsv	209	src/extra.py
+S6	Which associations are sensitive to cell-marker adjustment?	external/results/region_adjustment_blocks.tsv	30	src/extra.py
+S6	Which associations are sensitive to cell-marker adjustment?	external/results/comparators.tsv	12	src/extra.py
+S6	Which associations are sensitive to cell-marker adjustment?	external/results/GSE195783_summary.tsv	36	src/extra.py
+S6	Which associations are sensitive to cell-marker adjustment?	tables/scale.tsv	72	src/extra.py
+S7	Timing of astrocytic C3 expression and its association with macrophage lipid scores	data/atlas/time.tsv	168	src/cells.py
+S7	Timing of astrocytic C3 expression and its association with macrophage lipid scores	data/review/ribotag_paired.tsv	56	src/cells.py
+S7	Timing of astrocytic C3 expression and its association with macrophage lipid scores	tables/state_test.tsv	6	src/cells.py
+S7	Timing of astrocytic C3 expression and its association with macrophage lipid scores	tables/states.tsv	47	src/cells.py
+S8	The C3 contrast increases while the lipid contrasts diverge	external/results/regional_levels.tsv	4	src/spatial.py
+S8	The C3 contrast increases while the lipid contrasts diverge	external/results/regional_levels_blocks.tsv	10	src/spatial.py
+S8	The C3 contrast increases while the lipid contrasts diverge	external/results/time_by_mask.tsv	16	src/spatial.py
+S8	The C3 contrast increases while the lipid contrasts diverge	external/results/region_adjustment_means.tsv	12	src/spatial.py
+S9	Gate sensitivity, paired enrichment and residual variation	tables/r3/within_mac.tsv	24	src/new.py
+S9	Gate sensitivity, paired enrichment and residual variation	tables/r3/lipid_gate.tsv	72	src/new.py
+S9	Gate sensitivity, paired enrichment and residual variation	tables/r3/ribo_specificity.tsv	32	src/new.py
+S9	Gate sensitivity, paired enrichment and residual variation	data/atlas/bodipy_genes.tsv	72	src/new.py
+S10	Neighbor composition and uncertainty in selected tissue	tables/r3/rings_five.tsv	60	src/new.py
+S10	Neighbor composition and uncertainty in selected tissue	tables/r3/neighbor_summary.tsv	4	src/new.py
+S10	Neighbor composition and uncertainty in selected tissue	tables/r3/scenario_summary.tsv	8	src/new.py
+S10	Neighbor composition and uncertainty in selected tissue	external/results/robust_means.tsv	209	src/new.py
+S11	Spatial distributions of the five transcripts and two cell-state scores	tables/r3/maps_five.tsv	2664	src/new.py
+S12	Regional changes in C3 and four comparator transcripts	tables/r3/adjustments.tsv	230	src/new.py
+S12	Regional changes in C3 and four comparator transcripts	tables/r3/crossmarker_all.tsv	208	src/new.py
+S13	Regional lipid contrasts after accounting for pan-myeloid RNA	tables/r3/adjustments.tsv	230	src/new.py
+S13	Regional lipid contrasts after accounting for pan-myeloid RNA	tables/r3/balance_summary.tsv	4	src/new.py
+S14	Dependence on expression scale, outer tissue extent and depth	tables/r4/change.tsv	192	src/r4fig.py
+S14	Dependence on expression scale, outer tissue extent and depth	tables/r4/depth_changes.tsv	8	src/r4fig.py
+S14	Dependence on expression scale, outer tissue extent and depth	tables/r4/c3_difference.tsv	2	src/r4fig.py
+S14	Dependence on expression scale, outer tissue extent and depth	tables/r4/depth_times.tsv	16	src/r4fig.py
+S15	Sensitivity of RiboTag time comparisons to statistical method and sample inclusion	tables/r4/time_exact.tsv	32	src/r4fig.py
+S15	Sensitivity of RiboTag time comparisons to statistical method and sample inclusion	tables/r4/sex_sensitivity.tsv	18	src/r4fig.py
+S15	Sensitivity of RiboTag time comparisons to statistical method and sample inclusion	tables/r4/sex_flow.tsv	74	src/r4fig.py
+S15	Sensitivity of RiboTag time comparisons to statistical method and sample inclusion	tables/r3/ribo_relative.tsv	32	src/r4fig.py
+S16	Influence of background and capture-group selection on joint rankings	tables/r4/context.tsv	24	src/r4fig.py
+S16	Influence of background and capture-group selection on joint rankings	tables/r4/C4b_influence.tsv	50	src/r4fig.py
+S16	Influence of background and capture-group selection on joint rankings	tables/r4/all_omissions.tsv	288	src/r4fig.py
+S17	Sensitivity to lesion definition and competing local signals	tables/zones_sensitivity.tsv	48	src/supp.py
+S17	Sensitivity to lesion definition and competing local signals	data/local/border_sensitivity.tsv	6	src/supp.py
+S17	Sensitivity to lesion definition and competing local signals	data/local/paths.tsv	8	src/supp.py
+S17	Sensitivity to lesion definition and competing local signals	data/local/paths_change.tsv	6	src/supp.py
+S17	Sensitivity to lesion definition and competing local signals	data/local/spatial_blocks.tsv	2056	src/supp.py
+S17	Sensitivity to lesion definition and competing local signals	data/local/joint_block.tsv	108	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	tables/initial.tsv	24	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	tables/phase.tsv	16	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	data/atlas/profiles.tsv	120	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	data/atlas/liana_Psap.tsv	748	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	data/validation/validation.tsv	28	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	data/review/maxT.tsv	258	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	data/sources/effects.tsv	4	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	data/local/time_desc.tsv	3	src/supp.py
+S18	Candidate ranking, source competition and temporal variation in the Psap association	data/local/time_models.tsv	42	src/supp.py
+S19	Receptor specificity and inflammatory regulation of C3	data/local/receptor_models.tsv	260	src/supp.py
+S19	Receptor specificity and inflammatory regulation of C3	data/local/cv_summary.tsv	156	src/supp.py
+S19	Receptor specificity and inflammatory regulation of C3	data/local/transfer.tsv	108	src/supp.py
+S19	Receptor specificity and inflammatory regulation of C3	data/local/spatial_blocks.tsv	2056	src/supp.py
+S19	Receptor specificity and inflammatory regulation of C3	data/local/spatial_contrasts.tsv	792	src/supp.py
+S19	Receptor specificity and inflammatory regulation of C3	data/atlas/bulk_result.tsv	2143	src/supp.py
+S19	Receptor specificity and inflammatory regulation of C3	data/atlas/effects_gene.tsv	3216	src/supp.py
+S19	Receptor specificity and inflammatory regulation of C3	data/atlas/crop.tsv	2820	src/supp.py
+S20	Communication scores and the contribution of astrocytic Psap	data/atlas/liana_rank.tsv	22	src/supp.py
+S20	Communication scores and the contribution of astrocytic Psap	data/atlas/liana_direction.tsv	110	src/supp.py
+S20	Communication scores and the contribution of astrocytic Psap	data/atlas/cellchat.tsv	2	src/supp.py
+S20	Communication scores and the contribution of astrocytic Psap	data/atlas/receptors.tsv	15	src/supp.py
+S20	Communication scores and the contribution of astrocytic Psap	data/atlas/nichenet.tsv	1290	src/supp.py
+S20	Communication scores and the contribution of astrocytic Psap	data/sources/split.tsv	1000	src/supp.py
+S20	Communication scores and the contribution of astrocytic Psap	data/sources/omit_arm.tsv	8	src/supp.py
+S21	Regulatory activity, receptor detection and additional spatial settings	data/atlas/tf_de.tsv	5250	src/supp.py
+S21	Regulatory activity, receptor detection and additional spatial settings	data/atlas/tf_link.tsv	105	src/supp.py
+S21	Regulatory activity, receptor detection and additional spatial settings	data/atlas/receiver.tsv	13950	src/supp.py
+S21	Regulatory activity, receptor detection and additional spatial settings	data/atlas/ko_dd.tsv	132	src/supp.py
+S21	Regulatory activity, receptor detection and additional spatial settings	data/atlas/space.tsv	630	src/supp.py
+S21	Regulatory activity, receptor detection and additional spatial settings	data/local/spatial.tsv	568	src/supp.py
+S22	PSAP–GPR37L1 as an exploratory test of source and receptor specificity	data/review/maxT.tsv	258	src/spatial.py
+S22	PSAP–GPR37L1 as an exploratory test of source and receptor specificity	external/results/screen_exact.tsv	3	src/spatial.py
+S22	PSAP–GPR37L1 as an exploratory test of source and receptor specificity	data/sources/effects.tsv	4	src/spatial.py
+S22	PSAP–GPR37L1 as an exploratory test of source and receptor specificity	data/local/cv_summary.tsv	156	src/spatial.py
+S22	PSAP–GPR37L1 as an exploratory test of source and receptor specificity	data/local/transfer.tsv	108	src/spatial.py
+S22	PSAP–GPR37L1 as an exploratory test of source and receptor specificity	data/local/receptor_models.tsv	260	src/spatial.py
+S22	PSAP–GPR37L1 as an exploratory test of source and receptor specificity	data/local/spatial_blocks.tsv	2056	src/spatial.py
+S22	PSAP–GPR37L1 as an exploratory test of source and receptor specificity	tables/r3/marginal.tsv	2	src/spatial.py
+S23	Individual capture groups and published macrophage marker sets	tables/r5/S22b_groups.tsv	680	src/r5fig.py
+S23	Individual capture groups and published macrophage marker sets	tables/r5/S22c_changes.tsv	136	src/r5fig.py
+S24	Individual observations in the cell-based analyses	tables/r5/S22e_IP_individual.tsv	28	src/r5fig.py
+S24	Individual observations in the cell-based analyses	data/atlas/profiles.tsv	120	src/r5fig.py
+S25	Myeloid lipid scores in four injury studies and in lipid-sorted cells	data/atlas/map_mac.tsv	7930	src/cells.py
+S25	Myeloid lipid scores in four injury studies and in lipid-sorted cells	data/atlas/profiles.tsv	120	src/cells.py
+S25	Myeloid lipid scores in four injury studies and in lipid-sorted cells	data/atlas/foam.tsv	36	src/cells.py
+S25	Myeloid lipid scores in four injury studies and in lipid-sorted cells	tables/initial.tsv	24	src/cells.py
+S25	Myeloid lipid scores in four injury studies and in lipid-sorted cells	tables/umap_foam.tsv	640	src/cells.py
+S25	Myeloid lipid scores in four injury studies and in lipid-sorted cells	tables/r3/lipid_gate.tsv	72	src/cells.py
+S26	Timing and cellular enrichment of five inflammatory transcripts	tables/r3/ribo_IP.tsv	30	src/new.py
+S26	Timing and cellular enrichment of five inflammatory transcripts	tables/r3/ribo_enrichment.tsv	35	src/new.py
+S26	Timing and cellular enrichment of five inflammatory transcripts	tables/r3/sources_five.tsv	5	src/new.py
+S26	Timing and cellular enrichment of five inflammatory transcripts	tables/r3/ribo_relative.tsv	32	src/new.py
+S27	Changes in C3, a myeloid lipid signature and C4b on the same regional masks	external/results/regional_levels.tsv	4	src/r4fig.py
+S27	Changes in C3, a myeloid lipid signature and C4b on the same regional masks	tables/r3/adjustments.tsv	230	src/r4fig.py
+S27	Changes in C3, a myeloid lipid signature and C4b on the same regional masks	tables/r3/differential_changes.tsv	80	src/r4fig.py
+S27	Changes in C3, a myeloid lipid signature and C4b on the same regional masks	tables/r4/C4b_influence.tsv	50	src/r4fig.py
+S27	Changes in C3, a myeloid lipid signature and C4b on the same regional masks	tables/r4/full_context.tsv	25533	src/r4fig.py
+S28	Tissue selection and the composition of the lipid score	tables/r6/threshold_summary.tsv	570	src/r6fig.py
+S28	Tissue selection and the composition of the lipid score	tables/r6/subsets.tsv	224	src/r6fig.py
+S29	Section-level image localization and alternative window widths	tables/r6/image_locations.tsv	108	src/r6fig.py
+S29	Section-level image localization and alternative window widths	tables/r6/image_axial_changes.tsv	36	src/r6fig.py
+S30	Lipid and pan-myeloid scores on matched regional masks	tables/r7/pan_comparison.tsv	42	src/r7fig.py
+S30	Lipid and pan-myeloid scores on matched regional masks	tables/r7/rule_summary.tsv	6	src/r7fig.py
+S31	Overlap of axial flanks and RNA regions in the crush atlas	tables/r7/flank_overlap.tsv	2	src/r7fig.py
+S31	Overlap of axial flanks and RNA regions in the crush atlas	tables/r7/flank_overlap_by_section.tsv	24	src/r7fig.py
+S31	Overlap of axial flanks and RNA regions in the crush atlas	tables/r7/flank_reanalysis.tsv	48	src/r7fig.py
+S31	Overlap of axial flanks and RNA regions in the crush atlas	tables/r7/high_exclusion.tsv	6	src/r7fig.py
+S32	Geometry, tied windows and cross-study sensitivity	tables/r7/grid_effects.tsv	54	src/r7fig.py
+S32	Geometry, tied windows and cross-study sensitivity	tables/r7/joint_ties.tsv	216	src/r7fig.py
+S32	Geometry, tied windows and cross-study sensitivity	tables/r7/tie_summary.tsv	9	src/r7fig.py
+S32	Geometry, tied windows and cross-study sensitivity	tables/r7/between_series_descriptive.tsv	9	src/r7fig.py
+S33	Transcriptome-wide context for changes in regional C3 enrichment	tables/r4/full_context.tsv	25533	src/r4fig.py
+S33	Transcriptome-wide context for changes in regional C3 enrichment	tables/r4/ranks.tsv	28149	src/r4fig.py
+S33	Transcriptome-wide context for changes in regional C3 enrichment	tables/r4/context.tsv	24	src/r4fig.py
+S33	Transcriptome-wide context for changes in regional C3 enrichment	tables/r4/C4b_influence.tsv	50	src/r4fig.py
+S33	Transcriptome-wide context for changes in regional C3 enrichment	tables/r4/all_omissions.tsv	288	src/r4fig.py
+S34	C1q subunits and direct differences in regional change	tables/r8/subunit_models.tsv	66	src/r8fig.py
+S35	Common sequencing depths with changing or fixed sets of spots	tables/r8/all_depth.tsv	224	src/r8fig.py
+S35	Common sequencing depths with changing or fixed sets of spots	tables/r8/common_support.tsv	140	src/r8fig.py
+S36	Sensitivity of smoothed spatial contrasts to tissue selection and bandwidth	tables/r8/profile_contrast.tsv	224	src/r8fig.py
+S37	Marker thresholds and additional comparison transcripts	tables/r8/complement_depth.tsv	110	src/r8fig.py
+S37	Marker thresholds and additional comparison transcripts	tables/r6/threshold_summary.tsv	570	src/r8fig.py
+S38	Individual capture groups contributing to the regional and distance comparisons	tables/r8/subunit_groups.tsv	30	src/r8fig.py
+S38	Individual capture groups contributing to the regional and distance comparisons	tables/r8/profile_groups.tsv	2320	src/r8fig.py
+S39	Selection of tissue and direction of complement changes	tables/r9/all_rules.tsv	304	src/r9fig.py
+S39	Selection of tissue and direction of complement changes	tables/r9/rule_counts.tsv	2	src/r9fig.py
+S40	Changes in fractional ranks and after pooling regional counts	tables/r9/contrasts.tsv	568	src/r9fig.py
+S41	Paired changes of reference and descriptive differences between series	tables/r9/band_differences.tsv	176	src/r9fig.py
+S41	Paired changes of reference and descriptive differences between series	tables/r9/cross_series.tsv	44	src/r9fig.py
+S42	Paired astrocyte RiboTag and flow-through fractions	tables/r9/fraction_pairs.tsv	168	src/r9fig.py
+S42	Paired astrocyte RiboTag and flow-through fractions	tables/r9/fraction_summary.tsv	6	src/r9fig.py
+S43	Local associations of C3 with the myeloid lipid score in neighboring spots	tables/scale.tsv	72	src/spatial.py
+S43	Local associations of C3 with the myeloid lipid score in neighboring spots	external/results/GSE195783_summary.tsv	36	src/spatial.py
+S43	Local associations of C3 with the myeloid lipid score in neighboring spots	external/results/robust_means.tsv	209	src/spatial.py
+S43	Local associations of C3 with the myeloid lipid score in neighboring spots	external/results/robust_blocks.tsv	715	src/spatial.py
+S43	Local associations of C3 with the myeloid lipid score in neighboring spots	external/results/matched_diagnostics.tsv	65	src/spatial.py
+S43	Local associations of C3 with the myeloid lipid score in neighboring spots	tables/r3/neighbor_summary.tsv	4	src/spatial.py
+S43	Local associations of C3 with the myeloid lipid score in neighboring spots	tables/r3/matched_summary.tsv	8	src/spatial.py
+S44	Lipid dye sorting, astrocyte RNA and spatial changes in complement transcripts	tables/r6/lipid_sort_recheck.tsv	12	src/r6fig.py
+S44	Lipid dye sorting, astrocyte RNA and spatial changes in complement transcripts	tables/r5/S22c_changes.tsv	136	src/r6fig.py
+S44	Lipid dye sorting, astrocyte RNA and spatial changes in complement transcripts	tables/r3/adjustments.tsv	230	src/r6fig.py
+S44	Lipid dye sorting, astrocyte RNA and spatial changes in complement transcripts	tables/r8/subunit_models.tsv	66	src/r6fig.py
+S44	Lipid dye sorting, astrocyte RNA and spatial changes in complement transcripts	tables/r9/IP_time.tsv	30	src/r6fig.py
+S44	Lipid dye sorting, astrocyte RNA and spatial changes in complement transcripts	tables/r9/fraction_summary.tsv	6	src/r6fig.py
+S45	C4b ordering across 19 overlapping selection rules	tables/r10/c4_rules.tsv	38	src/r10fig.py
+S46	Pan-myeloid balancing between adjacent and farther outer bands	tables/r10/pan_direct.tsv	304	src/r10fig.py
+S47	Complement and myeloid lipid RNA at spinal lesion borders	tables/tissue.tsv	23456	src/spatial.py
+S47	Complement and myeloid lipid RNA at spinal lesion borders	external/results/GSE195783_spots.tsv	7514	src/spatial.py
+S47	Complement and myeloid lipid RNA at spinal lesion borders	external/results/mask_summary.tsv	32	src/spatial.py
+S47	Complement and myeloid lipid RNA at spinal lesion borders	tables/r9/map_scores.tsv	28472	src/spatial.py
+S48	Changes in RNA gradients with distance from the inferred lesion core	tables/r8/profiles.tsv	6496	src/r8fig.py
+S48	Changes in RNA gradients with distance from the inferred lesion core	tables/r9/contrasts.tsv	568	src/r8fig.py

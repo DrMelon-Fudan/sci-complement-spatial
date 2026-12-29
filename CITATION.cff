@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this version of the workflow and the original studies for the datasets you use."
+title: "C3 RNA gains lesion-border enrichment relative to C1q transcripts after spinal cord crush in mice — analysis code and derived data"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: Wen
+    given-names: Shuzhan
+  - family-names: Sun
+    given-names: Shiwei
+  - family-names: Su
+    given-names: Heng
+  - family-names: Lv
+    given-names: Zhicheng
+  - family-names: Wang
+    given-names: Jin
+  - family-names: Lyu
+    given-names: Feizhou
+  - family-names: Xu
+    given-names: Shun
+repository-code: "https://github.com/DrMelon-Fudan/sci-complement-spatial"
+keywords:
+  - spinal cord injury
+  - spatial transcriptomics
+  - complement
+  - mouse

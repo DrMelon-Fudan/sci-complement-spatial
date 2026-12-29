@@ -1,0 +1,243 @@
+file	rows_excluding_header	columns	fields
+S10a_Capture.tsv	715	8	site | group | block | model | r | nf | centers | nsec
+S10b_Models.tsv	209	10	site | group | model | r | nf | low | high | blocks | nsec | centers
+S10c_Omissions.tsv	19	13	site | group | n | attenuated | positive | raw | adjusted | noMyeloid | noAstrocyte | looRawMin | looRawMax | looFullMin | looFullMax
+S11a_Sections.tsv	2090	8	site | group | block | section | model | n | r | nf
+S11b_Outcomes.tsv	12	9	site | group | outcome | composition | full | geometry | quality | raw | withECM
+S11c_Grid.tsv	144	7	section | block | group | ring | shared | either | jaccard
+S11d_Grid_models.tsv	24	14	site | group | zone | step | blocks | nsec | centers | min | max | r1 | r2 | r3 | r4 | diff
+S11e_Hemisection_rings.tsv	228	12	site | group | block | section | zone | step | n | r1 | r2 | r3 | r4 | diff
+S11f_Atlas_spared_rings.tsv	666	12	site | group | block | section | zone | step | n | r1 | r2 | r3 | r4 | diff
+S11g_Central_Psap.tsv	8	10	group | zone | source | r1 | r2 | r3 | r4 | nearFar | addPsap | unadjusted
+S12_Figure_sources.tsv	197	5	figure | description | source_from_project_root | rows | drawing_script
+S13a_sources_five.tsv	5	7	gene | A | same | M | median_AM | IP_greater | median_IP
+S13b_cell_expression.tsv	240	7	library | study | cell | gene | n | detected | logCPM
+S13c_ribo_IP.tsv	30	6	gene | day | contrast | b | q | detected
+S13d_ribo_pairs.tsv	140	6	day | gene | pairID | Flow | IP | difference
+S13e_ribo_enrichment.tsv	35	5	gene | day | median | positive | n
+S13f_ribo_relative.tsv	32	10	comparator | early | late | n0 | n1 | delta | lo | hi | p | q
+S13g_ribo_specificity.tsv	32	8	comparator | early | late | delta | lo | hi | p | q
+S13h_lipid_gate.tsv	72	10	day | type | leave | pos | neg | raw | quality | plusPan | Pan | panel
+S13i_within_mac.tsv	24	9	library | study | day | n | r | raw | quality | resid | frac
+S14a_crossmarker_all.tsv	208	5	site | mask | model | gene | change
+S14b_crossmarker_summary.tsv	26	7	site | model | gene | standard | n_positive | minimum | maximum
+S14c_paired_masks.tsv	160	7	site | model | mask | c3 | gene | change | d_change
+S14d_mask_changes.tsv	144	7	site | model | mask | gene | late | early | change
+S15a_adjustments.tsv	230	8	site | model | gene | d7 | late | change | lowest | highest
+S15b_differential_changes.tsv	80	8	site | model | comparator | d7 | late | change | lowest | highest
+S15c_period_effects.tsv	460	10	site | group | model | gene | edge | outer | estimate | minimum | maximum | n
+S15d_block_effects.tsv	1150	9	site | group | block | model | gene | delta | n | edge | outer
+S15e_section_effects.tsv	4200	11	site | group | block | section | model | gene | delta | edge | outer | nBorder | nOuter
+S15f_balance_summary.tsv	4	5	site | group | Pan | Foam | C3
+S15g_balance_groups.tsv	10	6	site | group | block | Pan | Foam | C3
+S15h_balance_sections.tsv	35	11	site | group | block | section | nBins | common | nE | nO | Pan | Foam | C3
+S16a_neighbor_summary.tsv	4	14	site | group | n | sameN | mincenters | R1edge | R1core | R4edge | raw | raw_matched | raw_edge | full | full_matched | full_edge
+S16b_neighbor_sections.tsv	34	15	site | group | block | section | n | sameN | R1edge | R1core | R4edge | raw | raw_matched | raw_edge | full | full_matched | full_edge
+S16c_neighbor_groups.tsv	10	15	site | group | block | n | sameN | mincenters | R1edge | R1core | R4edge | raw | raw_matched | raw_edge | full | full_matched | full_edge
+S16d_matched_summary.tsv	8	6	site | group | model | mid | lo | hi
+S16e_matched_draws.tsv	2000	5	site | group | draw | raw | full
+S17a_rings_five.tsv	60	9	site | group | gene | step | r1 | r2 | r3 | r4 | diff
+S17b_rings_blocks.tsv	150	10	site | group | block | gene | step | r1 | r2 | r3 | r4 | diff
+S17c_rings_sections.tsv	510	13	site | group | block | section | zone | step | n | r1 | r2 | r3 | r4 | diff | gene
+S17d_changes.tsv	36	8	site | readout | model | D7 | later | change | lo | hi
+S17e_regional_groups.tsv	210	7	site | group | model | readout | block | b | units
+S17f_maps_five.tsv	2664	14	barcode | section | group | U | V | zone | Foam | C3 | site | Cebpd | Serpina3n | C1qa | Spp1 | Pan
+S18a_full_context.tsv	25533	35	gene | baseline_crush | detect_crush | early_crush | late_crush | markers_crush | quality_crush | raw_D7_078 | raw_D7_105 | raw_D7_106 | raw_M2_078 | raw_M2_105 | raw_M2_106 | adj_D7_078 | adj_D7_105 | adj_D7_106 | adj_M2_078 | adj_M2_105 | adj_M2_106 | raw_crush | baseline_hemi | detect_hemi | early_hemi | late_hemi | markers_hemi | quality_hemi | raw_D28_GSM5850305 | raw_D28_GSM5850309 | raw_D7_GSM5850303 | raw_D7_GSM5850307 | adj_D28_GSM5850305 | adj_D28_GSM5850309 | adj_D7_GSM5850303 | adj_D7_GSM5850307 | raw_hemi
+S18b_context.tsv	24	8	context | model | n | bothPos | crushGE | hemiGE | bothGE | genes
+S18c_baseline.tsv	200	36	gene | baseline_crush | detect_crush | early_crush | late_crush | markers_crush | quality_crush | raw_D7_078 | raw_D7_105 | raw_D7_106 | raw_M2_078 | raw_M2_105 | raw_M2_106 | adj_D7_078 | adj_D7_105 | adj_D7_106 | adj_M2_078 | adj_M2_105 | adj_M2_106 | raw_crush | baseline_hemi | detect_hemi | early_hemi | late_hemi | markers_hemi | quality_hemi | raw_D28_GSM5850305 | raw_D28_GSM5850309 | raw_D7_GSM5850303 | raw_D7_GSM5850307 | adj_D28_GSM5850305 | adj_D28_GSM5850309 | adj_D7_GSM5850303 | adj_D7_GSM5850307 | raw_hemi | distance
+S18d_baseline_and_contrast.tsv	200	36	gene | baseline_crush | detect_crush | early_crush | late_crush | markers_crush | quality_crush | raw_D7_078 | raw_D7_105 | raw_D7_106 | raw_M2_078 | raw_M2_105 | raw_M2_106 | adj_D7_078 | adj_D7_105 | adj_D7_106 | adj_M2_078 | adj_M2_105 | adj_M2_106 | raw_crush | baseline_hemi | detect_hemi | early_hemi | late_hemi | markers_hemi | quality_hemi | raw_D28_GSM5850305 | raw_D28_GSM5850309 | raw_D7_GSM5850303 | raw_D7_GSM5850307 | adj_D28_GSM5850305 | adj_D28_GSM5850309 | adj_D7_GSM5850303 | adj_D7_GSM5850307 | raw_hemi | distance
+S18e_C4b_influence.tsv	50	7	model | site | scenario | C3 | C4b | gap | rank
+S18f_all_omissions.tsv	288	7	model | crush | hemi | c3a | c3b | both_ge | both_pos
+S18g_ranks.tsv	28149	6	gene | model | crush | hemi | rank_crush | rank_hemi
+S19a_section.tsv	3360	15	site | group | block | section | bound | scale | readout | nE | nO | depthE | depthO | distO | edge | outer | delta
+S19b_group.tsv	960	13	site | group | block | bound | scale | readout | e | o | b | n | minO | maxO | medianDist
+S19c_change.tsv	192	14	site | bound | scale | readout | day7 | later | de | do | change | low | high | sections7 | sectionsL | minN
+S19d_direct.tsv	160	7	site | bound | scale | comparator | change | low | high
+S19e_overlap.tsv	210	11	site | group | block | section | gene | coef | n | neg_mass | remain | nE | nO
+S1_Data.tsv	13	4	Series | Material | Use in this study | Interpretation
+S20a_c3_unit.tsv	35	16	site | group | block | section | obs | pE | pO | muE | muO | pDiff | muDiff | detection_component | positive_component | lnCPMratio | depthE | depthO
+S20b_c3_group.tsv	10	15	site | group | block | obs | pE | pO | muE | muO | pDiff | muDiff | detection_component | positive_component | lnCPMratio | depthE | depthO
+S20c_c3_time.tsv	4	14	site | group | obs | pE | pO | muE | muO | pDiff | muDiff | detection_component | positive_component | lnCPMratio | depthE | depthO
+S20d_c3_difference.tsv	2	13	site | obs | pE | pO | muE | muO | pDiff | muDiff | detection_component | positive_component | lnCPMratio | depthE | depthO
+S20e_depth_sections.tsv	140	11	site | group | block | section | nE | nO | obs | det | subsampled | subdet | target
+S20f_depth_times.tsv	16	9	site | target | group | units | count | obs | det | subsampled | subdet
+S20g_depth_changes.tsv	8	6	site | target | obs | det | subsampled | subdet
+S21a_time_exact.tsv	32	12	comparator | early | late | effect | pWelch | pExact | allocations | earlyMin | earlyMax | lateMin | lateMax | qExact
+S21b_sex_flow.tsv	74	6	id | day | tag | sexGeo | pair | use
+S21c_sex_sensitivity.tsv	18	6	set | n5 | n14 | gene | change | C3_minus_gene
+S21d_RiboTag_time_course.tsv	168	5	gene | contrast | b | t | q
+S22a_member_estimates.tsv	22	35	gene | baseline_crush | detect_crush | early_crush | late_crush | markers_crush | quality_crush | raw_D7_078 | raw_D7_105 | raw_D7_106 | raw_M2_078 | raw_M2_105 | raw_M2_106 | adj_D7_078 | adj_D7_105 | adj_D7_106 | adj_M2_078 | adj_M2_105 | adj_M2_106 | raw_crush | baseline_hemi | detect_hemi | early_hemi | late_hemi | markers_hemi | quality_hemi | raw_D28_GSM5850305 | raw_D28_GSM5850309 | raw_D7_GSM5850303 | raw_D7_GSM5850307 | adj_D28_GSM5850305 | adj_D28_GSM5850309 | adj_D7_GSM5850303 | adj_D7_GSM5850307 | raw_hemi
+S22b_groups.tsv	680	6	series | model | set | time | group | score
+S22c_changes.tsv	136	12	series | model | set | genes | D7 | late | change | min | max | C3gap | minGap | maxGap
+S22d_omissions.tsv	1700	7	series | model | set | omit7 | omitLater | change | gapC3
+S22e_IP_individual.tsv	28	8	C3 | C4b | Cebpd | Serpina3n | C1qa | Spp1 | day | sample
+S22f_moderated.tsv	36	7	gene | day | effect | moderated_t | df | P | q
+S22g_Welch.tsv	32	12	comparator | early | late | n0 | n1 | delta | lo | hi | p | q | welch_t | df
+S23a_D7_thresholds.tsv	2	3	site | qa | qg
+S23b_all_56_subsets.tsv	336	6	site | contrast | v | genes | restricted | lowrank
+S23c_components.tsv	104	9	site | area | mask | variable | D7 | late | change | lower | upper
+S23d_covariate_overlap.tsv	24	7	raw | adjusted | no_overlap | no_Gpr34 | no_Ccr2_Plac8 | set | series
+S23e_depth_and_eligibility.tsv	4	4	site | place | mean600 | target600
+S23f_eligibility_groups.tsv	150	12	site | group | block | ring | units | N | min_n | C3 | Foam | Pan | Lipid5 | definition
+S23g_eligibility_levels.tsv	60	12	site | group | definition | ring | groups | units | N | min_n | C3 | Foam | Pan | Lipid5
+S23h_eligibility_results.tsv	40	8	site | definition | variable | sections | core | edge | outer | change
+S23i_fixed_reestimated.tsv	100	8	model | chgC3 | chgL | site | rule | omit7 | omitLate | gap
+S23j_lipid_sort_recheck.tsv	12	8	day | type | set | pos | neg | raw | quality | plusPan
+S23k_regional_capture.tsv	5050	9	site | group | block | zone | readout | units | spots | y | mode
+S23l_regional_change.tsv	1956	12	site | mode | contrast | readout | n | day7 | later | change | min_omit | max_omit | all_pairs | pairs_positive
+S23m_regional_means.tsv	2020	9	site | mode | zone | readout | group | level | groups | units | spots
+S23n_selection_by_unit.tsv	70	11	site | group | block | section | place | prop | eligible | excluded | all | n | depth
+S23o_selection_summary.tsv	8	8	site | group | place | prop | eligible | excluded | all | depth
+S23p_subsets.tsv	224	7	site | mask | edge | outer | set | restricted | diff
+S23q_threshold_groups.tsv	570	14	site | group | block | model | units | minE | minO | C3 | Lipid | Lipid5 | pr | rule | gap | gap5
+S23r_threshold_summary.tsv	570	12	site | pr | rule | model | signal | n7 | late | minE | minO | chg | min | max
+S23s_two_cell_check.tsv	240	6	study | library | variable | Astro | Mac | difference
+S24a_high_axial_blocks.tsv	72	8	width | selection | region | group | block | C3 | lipid | D
+S24b_high_axial_changes.tsv	36	9	width | selection | region | variable | d7 | late | change | min | max
+S24c_high_axial_sections.tsv	288	11	group | block | section | nA | nB | C3 | lipid | D | width | selection | region
+S24d_high_locations.tsv	108	17	section | width | focus | half_length | n | in_tissue | peak | median | range90 | block | group | center | gap | mid | within | null | beat
+S24e_high_points.tsv	33415	10	barcode | section | group | block | px | py | axis | rb | zone | center
+S24f_high_summary.tsv	9	9	group | width | n | within | better | typical | mid | baseline | contrast
+S24g_high_tint.tsv	24	8	group | block | section | core | outer | distant | nearby | axisCenter
+S24h_image_axial_blocks.tsv	72	8	width | selection | region | group | block | C3 | lipid | D
+S24i_image_axial_changes.tsv	36	9	width | selection | region | variable | d7 | late | change | min | max
+S24j_image_axial_sections.tsv	288	11	group | block | section | nA | nB | C3 | lipid | D | width | selection | region
+S24k_image_locations.tsv	108	17	section | width | focus | half_length | n | in_tissue | peak | median | range90 | block | group | center | gap | mid | within | null | beat
+S24l_image_points.tsv	33415	10	barcode | section | group | block | px | py | axis | rb | zone | center
+S24m_image_summary.tsv	9	9	group | width | n | within | better | typical | mid | baseline | contrast
+S24n_image_tint.tsv	24	8	group | block | section | core | outer | distant | nearby | axisCenter
+S24o_raw_sources.tsv	36	3	file | sha256 | source
+S24p_high_raw_sources.tsv	36	3	file | sha256 | source
+S25a_pan_comparison.tsv	42	7	site | metric | change | lo | hi | analysis | model
+S25b_group_values.tsv	60	6	site | group | block | metric | v | n
+S25c_rule_summary.tsv	6	11	site | model | rules | C3positive | lipidNegative | opposite | opposite_omission | Dpositive | Dpositive_omission | Dmin | Dmax
+S25d_rule_details.tsv	114	15	site | rule | pr | model | minE | minO | chg_C3 | chg_Lipid | chg_gap | min_C3 | min_Lipid | min_gap | max_C3 | max_Lipid | max_gap
+S25e_rank_recheck.tsv	12	7	site | metric | change | lo | hi | analysis | model
+S25f_rank_adjusted.tsv	6	7	site | metric | change | lo | hi | analysis | model
+S25g_ranks.tsv	3	4	model | rankCrush | rankHemi | joint
+S25h_slide_pairs_descriptive.tsv	3	10	block | C3_D7 | C3_M2 | Lipid_D7 | Lipid_M2 | gap_D7 | gap_M2 | C3diff | Lipiddiff | Ddiff
+S25i_slide_check.tsv	27	4	model | block | variable | diff
+S25j_between_series_descriptive.tsv	9	8	model | variable | first | second | diff | lo | hi | N
+S26a_alternative_order.tsv	40	5	site | section | ec75 | ec85 | relative
+S26b_depth_check.tsv	16	6	site | group | target | count | units | n
+S26c_distance_audit.tsv	4	6	site | group | n | main_distance_errors | fixed_core_nominal | rebuilt_nominal
+S26d_flank_overlap.tsv	2	15	group | sites | nFlank | nDistal | coreFraction | distalCore | edgeFraction | edgeAllFraction | captureFraction | jaccard | farOuter | distantAll | nEdge | nBoth | nNoCore
+S26e_flank_overlap_by_section.tsv	24	17	group | block | section | sites | nFlank | nDistal | coreFraction | distalCore | edgeFraction | edgeAllFraction | captureFraction | jaccard | farOuter | distantAll | nEdge | nBoth | nNoCore
+S26f_flank_reanalysis.tsv	48	9	site | metric | change | lo | hi | analysis | model | minEdge | minOuter
+S26g_grid_effects.tsv	54	7	site | metric | change | lo | hi | analysis | model
+S26h_grid_invariance.tsv	2	3	site | order_diff | mirror_diff
+S26i_grid_spots.tsv	30861	8	site | group | block | section | barcode | zone | nominal | full
+S26j_grid_transitions.tsv	41	6	site | group | zone | nominal | full | count
+S26k_high_exclusion.tsv	6	7	site | metric | change | lo | hi | analysis | model
+S26l_image_exclusion.tsv	6	7	site | metric | change | lo | hi | analysis | model
+S26m_joint_ties.tsv	216	9	site | metric | change | lo | hi | analysis | model | combination | changed
+S26n_maximum_candidates.tsv	63	6	section | opt | core | changed | edge | outer
+S26o_order_effects.tsv	72	7	site | metric | change | lo | hi | analysis | model
+S26p_order_variation.tsv	40	4	section | changed | total | maximum
+S26q_tie_summary.tsv	9	8	metric | model | n | min | max | minOm | maxOm | maxChanged
+S26r_ties.tsv	40	11	site | section | n | first | last | span | ncc | diff | core | edge | outer
+S27a_all_depth.tsv	224	11	site | variable | spots | units | early | late | delta | lo | hi | method | umi
+S27b_common_support.tsv	140	10	site | variable | spots | units | early | late | delta | lo | hi | umi
+S27c_matched_depth.tsv	108	16	site | variable | early | later | change | lo | hi | pairs_pos | pairs | pair_min | pair_max | units | spots | minEdge | minOuter | scenario
+S27d_matched_depth_groups.tsv	40	14	target | site | group | block | units | minEdge | minOuter | count | C3 | Lipid | Pan | D | C3_Pan | Lipid_Pan
+S27e_complement_depth.tsv	110	8	target | site | variable | C3 | gene | difference | lo | hi
+S27f_thresholds.tsv	456	18	site | variable | early | later | change | lo | hi | pairs_pos | pairs | pair_min | pair_max | units | spots | minEdge | minOuter | scenario | rule | pr
+S27g_thresholds_counts.tsv	24	11	site | scenario | variable | n | minimum | maximum | positive | allPositive | allNegative | straddle | minUnits
+S27h_axial.tsv	48	16	site | variable | early | later | change | lo | hi | pairs_pos | pairs | pair_min | pair_max | units | spots | minEdge | minOuter | scenario
+S28a_joint_bands.tsv	364	11	site | variable | change | lo | hi | n | smallest | df | filter | band | model
+S28b_profile_contrast.tsv	224	10	site | selection | bandwidth | scale | variable | early | late | delta | lo | hi
+S28c_profile_groups.tsv	2320	24	site | group | block | radius | selection | bandwidth | scale | units | min_neff | max_nearest | C3 | C4b | C1qa | C1qb | C1qc | C1q | Lipid | Pan | D | C3_C1q | C3_C4b | Lipid_Pan | C3_Pan | Lipid_C1q
+S28d_profile_units.tsv	8120	24	site | group | block | section | radius | neff | nearest | C3 | C4b | C1qa | C1qb | C1qc | C1q | Lipid | Pan | D | C3_C1q | C3_C4b | Lipid_Pan | C3_Pan | Lipid_C1q | selection | bandwidth | scale
+S28e_profiles.tsv	6496	14	site | radius | selection | bandwidth | scale | variable | nunit | min_neff | max_nearest | early | late | delta | lo | hi
+S28f_bin_changes.tsv	110	10	selection | variable | segment | N | minSize | early | late | change | lo | hi
+S28g_bin_comparisons.tsv	90	8	selection | variable | segment.y | Ntarget | Nref | change | lo | hi
+S28h_bins_astrocyte.tsv	120	12	group | block | section | segment | n | C3 | C4b | Lipid | Pan | cEq | lEq | pEq
+S28i_bins_none.tsv	144	12	group | block | section | segment | n | C3 | C4b | Lipid | Pan | cEq | lEq | pEq
+S28j_geometry.tsv	40	10	site | group | block | section | spots | core | edge | outer | disagree | shift_shuffle
+S29a_c1q_axial.tsv	24	8	site | variable | early | late | delta | lo | hi | scenario
+S29b_c1q_rules.tsv	228	9	site | variable | early | late | delta | lo | hi | scenario | cut
+S29c_component_groups.tsv	20	18	site | group | block | zone | C3 | C4b | C1qa | C1qb | C1qc | C1q | Lipid | Pan | D | C3_C1q | C3_C4b | Lipid_Pan | C3_Pan | Lipid_C1q
+S29d_components.tsv	56	8	site | zone | variable | early | late | delta | lo | hi
+S29e_group_recalc.tsv	10	13	site | group | block | units | minEdge | minOuter | count | C3 | Lipid | Pan | D | C3_Pan | Lipid_Pan
+S29f_lipid_members.tsv	16	12	site | mode | contrast | readout | n | day7 | later | change | min_omit | max_omit | all_pairs | pairs_positive
+S29g_subunit_groups.tsv	30	15	site | group | block | model | C3 | C4b | C1qa | C1qb | C1qc | C1q | Lipid | D | C3_C1q | C3_C4b | Lipid_C1q
+S29h_subunit_models.tsv	66	8	site | model | variable | early | late | delta | lo | hi
+S29i_units.tsv	35	12	site | group | block | section | ne | no | C3 | Lipid | Pan | D | C3_Pan | Lipid_Pan
+S2_Libraries.tsv	47	49	library | set | arm | strat | M | A | Y | low | delta | nAst | nHigh | depthA | depthM | my | A_umi | Y_umi | day | n | depth | F | logdepth | study | Adora2b | Birc3 | C3 | Cebpd | Celsr1 | Ednrb | Gabbr1 | Gabrb1 | Gpr37 | Gpr37l1 | Grm3 | Icam1 | Igf2r | Lrp1 | Nfkb2 | Nfkbia | P2ry1 | Psap | Relb | S1pr1 | Serpina3n | Sort1 | Tnfaip3 | xf | xm | xa | yc
+S2b_Marginal.tsv	2	7	set | n | strata | r | arrangements | exceed_abs | p_two_sided
+S30a_contrasts.tsv	568	14	site | design | model | scale | metric | day7 | late | change | lo | hi | n1 | n2 | amin | amax
+S30b_group_estimates.tsv	2840	9	site | group | block | design | model | scale | metric | v | units
+S30c_unit_estimates.tsv	9940	11	site | group | block | section | metric | value | info | negative | model | scale | design
+S30d_rule_counts.tsv	2	10	site | n | c3_rises | mean_falls | opposite | all_three_fall | opposite_all | robust_opposite | robust_opposite_all | robust_difference
+S30e_all_rules.tsv	304	13	site | variable | rule | cut | day7 | late | change | lo | hi | n1 | n2 | amin | amax
+S30f_selection_difference.tsv	16	11	site | variable | day7 | late | change | lo | hi | n1 | n2 | amin | amax
+S30g_tissue_support.tsv	8	8	site | group | zone | spots | medianUMI | medianDist | p90 | maxDist
+S30h_adjustment_support.tsv	6	6	site | design | minInfo | medianInfo | medianNegative | maxNegative
+S30i_map_scores.tsv	28472	2	barcode | C1q
+S31a_band_differences.tsv	176	13	site | metric | model | day7 | late | change | lo | hi | n1 | n2 | amin | amax | test
+S31b_cross_series.tsv	44	6	metric | model | diff | min | max | n
+S31c_profiles_recomputed.tsv	348	12	site | radius | variable | day7 | late | change | lo | hi | n1 | n2 | amin | amax
+S31d_regional_ranks.tsv	57	6	gene | cr | he | rkcr | rkhe | model
+S32a_fraction_pairs.tsv	168	6	day | pairID | variable | Flow | IP | diff
+S32b_fraction_summary.tsv	6	6	variable | positive | n | med | min | max
+S32c_fraction_days.tsv	42	5	day | variable | positive | n | med
+S32d_IP_time.tsv	30	4	day | gene | b | q
+S33a_geo.tsv	81	7	accession | public_date | title | indexed_samples | screen | reason_or_role | record
+S33b_eligibility.tsv	9	2	item | definition
+S33c_pubmed.tsv	38	5	PMID | title | journal | record | screening_scope
+S34a_sampling.tsv	35	9	site | group | block | section | border_n | border_pass | outer_n | outer_pass | spots
+S34b_eligibility.tsv	140	12	site | group | block | section | n | selected | pass | selC3 | selC1q | allC3 | allC1q | region
+S34c_support.tsv	16	8	site | group | region | equal | min | pooled | n | all
+S34d_c4map.tsv	28472	2	barcode | C4b
+S34e_coenrichment.tsv	4	9	site | group | n | C3pos | C1qpos | joint | joint3 | C3_larger | all4lipid
+S34f_unit_contrasts.tsv	35	19	site | group | block | section | test | scale | rule | C3 | C1q | C4b | Pan | Lipid | C1qa | C1qb | C1qc | Cfb | Cfh | C3ar1 | C5ar1
+S34g_regions.tsv	240	11	site | band | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S34h_region_groups.tsv	1200	7	site | group | block | band | rule | readout | v
+S35a_rules.tsv	2622	12	site | test | scale | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S35b_rule_groups.tsv	13376	9	site | group | block | test | scale | rule | readout | v | nUnit
+S35c_rule_support.tsv	665	9	site | group | block | section | edge | adj | far | outer | rule
+S35d_c4_rules.tsv	38	13	site | rule | change_C3_C4b | change_C4b_C1q | change_Q | lo_C3_C4b | lo_C4b_C1q | lo_Q | hi_C3_C4b | hi_C4b_C1q | hi_Q | ordered | stable
+S35e_series.tsv	12	5	model | readout | between | lower | upper
+S35f_all_pairs.tsv	45	18	readout | site.x | group.x | block.x | test.x | scale.x | rule.x | v.x | nUnit.x | site.y | group.y | block.y | test.y | scale.y | rule.y | v.y | nUnit.y | d
+S35g_band_attribution.tsv	32	18	site | rule | change_C1q | change_C1q_Pan | change_C3 | change_Pan | change_Q | lo_C1q | lo_C1q_Pan | lo_C3 | lo_Pan | lo_Q | hi_C1q | hi_C1q_Pan | hi_C3 | hi_Pan | hi_Q | largest
+S36a_gate_split.tsv	608	12	site | test | scale | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S36b_gate_groups.tsv	3040	9	site | group | block | test | scale | rule | readout | v | nUnit
+S36c_matched_mass.tsv	420	20	site | group | block | section | band | C3 | C1q | C4b | Pan | Lipid | C1qa | C1qb | C1qc | Cfb | Cfh | C3ar1 | C5ar1 | pass | overlap | rule
+S36d_matched_results.tsv	228	12	site | test | scale | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S36e_matched_groups.tsv	1140	9	site | group | block | test | scale | rule | readout | v | nUnit
+S36f_matched_direct.tsv	76	10	site | test | readout | early | late | change | lo | hi | pairMin | pairMax
+S36g_paired_selection.tsv	76	10	site | test | readout | early | late | change | lo | hi | pairMin | pairMax
+S37a_pan_direct.tsv	304	12	site | test | scale | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S37b_pan_direct_units.tsv	280	21	site | group | block | section | C3 | C1q | C4b | Pan | Lipid | C1qa | C1qb | C1qc | Cfb | Cfh | C3ar1 | C5ar1 | matched | N | rule | test | scale
+S37c_pan_groups.tsv	1520	9	site | group | block | test | scale | rule | readout | v | nUnit
+S38a_models.tsv	864	12	site | test | scale | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S38b_model_groups.tsv	4320	9	site | group | block | test | scale | rule | readout | v | nUnit
+S38c_depth.tsv	2432	12	site | test | scale | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S38d_model_and_depth.tsv	3600	12	site | test | scale | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S38e_grid.tsv	210	12	site | test | scale | rule | readout | early | late | change | lo | hi | pairMin | pairMax
+S38f_fractions.tsv	6	4	variable | n | positive | med
+S3a_Atlas.tsv	48	8	term | group | block | Core | Edge | Outer | EC | EO
+S3b_Regional_levels.tsv	10	10	site | group | block | units | Foam_Edge | Foam_Outer | Foam_contrast | C3_Edge | C3_Outer | C3_contrast
+S3c_Study_means.tsv	4	10	site | group | blocks | units | Foam_Edge | Foam_Outer | Foam_contrast | C3_Edge | C3_Outer | C3_contrast
+S4a_Atlas_spared.tsv	72	15	site | group | zone | step | blocks | nsec | n | r1min | r1max | nPos | r1 | r2 | r3 | r4 | diff
+S4b_Hemisection.tsv	36	14	site | group | zone | step | blocks | nsec | centers | min | max | r1 | r2 | r3 | r4 | diff
+S4c_Uninjured.tsv	6	14	site | group | zone | step | blocks | nsec | centers | min | max | r1 | r2 | r3 | r4 | diff
+S4d_Early.tsv	24	14	site | group | zone | step | blocks | nsec | centers | min | max | r1 | r2 | r3 | r4 | diff
+S5a_Screen.tsv	258	12	gene | source | r | p | pos | contrast | nnRank | q | rank_r | total | pmax_abs258 | pmax_abs129
+S5b_Exact.tsv	3	6	tests | rank_correlation | permutations | exceed | P | BH258
+S6_Receptors.tsv	260	15	set | model | gene | family | libraries | df | beta | lo | hi | pHC3 | r | P | nperm | maxHat | q
+S7a_Arrays.tsv	4	8	group | block | n | kept | included | edge | core | outer
+S7b_Components.tsv	43	7	block | group | section | n | kept | x_range | y_range
+S7c_Masks.tsv	16	14	block | group | section | n | ec80 | threshold | pitch | core | edge | outer | Foam | C3 | ecm_validate | ecm2
+S7d_Groups.tsv	4	8	block | group | n | foam | C3 | bothPos | FN1_CoreOuter | Postn_CoreOuter
+S7e_Atlas_replicates.tsv	9	6	slide | group | replicate | areas | sections | raw_spots
+S7f_scenario_units.tsv	36	3	day | idx | sections
+S7g_subset_scenarios.tsv	896	9	model | gene | keep7 | keep28 | groups7 | groups28 | n7 | n28 | change
+S7h_scenario_summary.tsv	8	7	model | gene | allgroups | n | min | max | npos
+S7i_Tissue_selection.tsv	16	9	group | block | section | published_sections_per_time | large_islands_per_time | eligible_islands_per_time | algorithm_eligible | reason | published_ID_match
+S8a_Time.tsv	16	26	site | mask | group_D7 | regions_D7 | paired_D7 | bothPos_D7 | used_D7 | nBlocks_D7 | Foam_D7 | C3_D7 | raw_D7 | full_D7 | group_late | regions_late | paired_late | bothPos_late | used_late | nBlocks_late | Foam_late | C3_late | raw_late | full_late | Foam_change | C3_change | raw_change | adjusted_change
+S8b_Omissions.tsv	25	5	site | omit_early | omit_late | dC3 | dFoam
+S8c_Definitions.tsv	32	12	site | group | mask | regions | paired | bothPos | used | nBlocks | Foam | C3 | raw | full
+S9a_Regions.tsv	12	9	site | group | model | nSections | nGroups | Foam | C3 | nBoth | min_fraction
+S9b_Groups.tsv	30	8	site | group | block | model | nSections | foam | c3 | min_fraction
+S9c_Sections.tsv	105	10	site | group | block | section | model | nEdge | nOuter | residual_fraction | Foam | C3

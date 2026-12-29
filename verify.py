@@ -1,0 +1,49 @@
+"""Compare the outputs of run_analysis.sh with the archived R10 results."""
+from pathlib import Path
+from hashlib import sha256
+import argparse
+import csv
+import sys
+
+def rows(path):
+    with path.open(encoding="utf-8", newline="") as fh:
+        return list(csv.DictReader(fh, delimiter="\t"))
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--code", type=Path, default=Path("code"))
+    cli.add_argument("--dataset", type=Path, default=Path("dataset"))
+    args = cli.parse_args()
+    code, dataset = args.code, args.dataset
+    failures = []
+    tables = rows(dataset / "Inventory.tsv")
+    paths = rows(dataset / "Source_paths.tsv")
+    sources = rows(dataset / "Tables/S12_Figure_sources.tsv")
+    if (len(tables), len(paths), len(sources)) != (242, 239, 197):
+        sys.exit("Unexpected inventory sizes. Use the v1.0.0 archives together.")
+    for row in tables:
+        path = dataset / "Tables" / row["file"]
+        if not path.is_file() or len(path.read_bytes().splitlines()) - 1 != int(row["rows_excluding_header"]):
+            failures.append(f"Inventory mismatch at {path}")
+    for row in paths:
+        path = code / row["path_in_code_workflow"]
+        expected = dataset / row["table"]
+        if not path.is_file() or sha256(path.read_bytes()).digest() != sha256(expected.read_bytes()).digest():
+            failures.append(f"Byte mismatch or missing file at {path}")
+    for row in sources:
+        src = code / row["source_from_project_root"]
+        if not src.is_file() or len(src.read_bytes().splitlines()) - 1 != int(row["rows"]):
+            failures.append(f"Unexpected figure source at {src}")
+    ids = [str(i) for i in range(1, 7)] + [f"S{i}" for i in range(1, 49)]
+    if {r["figure"] for r in sources} != set(ids):
+        failures.append("Figure source coverage differs from the expected 54 figures")
+    for key in ids:
+        path = code / "figures" / f"Figure_{key}.pdf"
+        if not path.is_file() or not path.read_bytes().startswith(b"%PDF-"):
+            failures.append(f"Missing PDF or invalid header at {path}")
+    if failures:
+        sys.exit("\n".join(failures))
+    print("Verified 242 inventory entries, 239 byte-identical mapped tables, 197 source rows and 54 PDF headers.")
+
+if __name__ == "__main__":
+    main()
