@@ -9,7 +9,7 @@ S11d_Grid_models.tsv	24	14	site | group | zone | step | blocks | nsec | centers 
 S11e_Hemisection_rings.tsv	228	12	site | group | block | section | zone | step | n | r1 | r2 | r3 | r4 | diff
 S11f_Atlas_spared_rings.tsv	666	12	site | group | block | section | zone | step | n | r1 | r2 | r3 | r4 | diff
 S11g_Central_Psap.tsv	8	10	group | zone | source | r1 | r2 | r3 | r4 | nearFar | addPsap | unadjusted
-S12_Figure_sources.tsv	197	5	figure | description | source_from_project_root | rows | drawing_script
+S12_Figure_sources.tsv	45	5	figure | description | source_from_project_root | rows | drawing_script
 S13a_sources_five.tsv	5	7	gene | A | same | M | median_AM | IP_greater | median_IP
 S13b_cell_expression.tsv	240	7	library | study | cell | gene | n | detected | logCPM
 S13c_ribo_IP.tsv	30	6	gene | day | contrast | b | q | detected

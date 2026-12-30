@@ -1,0 +1,55 @@
+archive_id	paper_id	display	archived_analysis
+1	1	Replotted	Complement RNA at the mouse spinal lesion border
+2	2	Replotted	Changes in border enrichment from day 7 to later sampling
+3	6	Replotted	Image-based axial localization in the crush sections before and after RNA core exclusion
+4	3	Replotted	Cellular context and regional changes in complement RNA
+5	5	Replotted	How the outer reference changes the comparison of complement transcripts
+6	4	Replotted	Regional changes under alternative marker selections
+S1		Extended diagnostics only	Study composition, graph structure and lipid-gate sensitivity
+S2		Extended diagnostics only	Astrocyte fraction enrichment and robustness of library associations
+S3	S1	Replotted	Transcriptomic lesion masks across all injured epicenter sections
+S4	S2	Replotted	Hemisection arrays and eligibility for regional analysis
+S5		Extended diagnostics only	Time contrasts and nearest-ring associations across border definitions
+S6		Extended diagnostics only	Which associations are sensitive to cell-marker adjustment?
+S7		Extended diagnostics only	Timing of astrocytic C3 expression and its association with macrophage lipid scores
+S8		Extended diagnostics only	The C3 contrast increases while the lipid contrasts diverge
+S9		Extended diagnostics only	Gate sensitivity, paired enrichment and residual variation
+S10		Extended diagnostics only	Neighbor composition and uncertainty in selected tissue
+S11		Extended diagnostics only	Spatial distributions of the five transcripts and two cell-state scores
+S12		Extended diagnostics only	Regional changes in C3 and four comparator transcripts
+S13		Extended diagnostics only	Regional lipid contrasts after accounting for pan-myeloid RNA
+S14		Extended diagnostics only	Dependence on expression scale, outer tissue extent and depth
+S15		Extended diagnostics only	Sensitivity of RiboTag time comparisons to statistical method and sample inclusion
+S16	S8	Selected panels or variables	Influence of background and capture-group selection on joint rankings
+S17		Extended diagnostics only	Sensitivity to lesion definition and competing local signals
+S18		Extended diagnostics only	Candidate ranking, source competition and temporal variation in the Psap association
+S19		Extended diagnostics only	Receptor specificity and inflammatory regulation of C3
+S20		Extended diagnostics only	Communication scores and the contribution of astrocytic Psap
+S21		Extended diagnostics only	Regulatory activity, receptor detection and additional spatial settings
+S22		Extended diagnostics only	PSAP–GPR37L1 as an exploratory test of source and receptor specificity
+S23		Extended diagnostics only	Individual capture groups and published macrophage marker sets
+S24		Extended diagnostics only	Individual observations in the cell-based analyses
+S25		Extended diagnostics only	Myeloid lipid scores in four injury studies and in lipid-sorted cells
+S26		Extended diagnostics only	Timing and cellular enrichment of five inflammatory transcripts
+S27		Extended diagnostics only	Changes in C3, a myeloid lipid signature and C4b on the same regional masks
+S28		Extended diagnostics only	Tissue selection and the composition of the lipid score
+S29	S5	Selected panels or variables	Section-level image localization and alternative window widths
+S30		Extended diagnostics only	Lipid and pan-myeloid scores on matched regional masks
+S31	S5	Selected panels or variables	Overlap of axial flanks and RNA regions in the crush atlas
+S32		Extended diagnostics only	Geometry, tied windows and cross-study sensitivity
+S33	S8	Selected panels or variables	Transcriptome-wide context for changes in regional C3 enrichment
+S34	S3	Selected panels or variables	C1q subunits and direct differences in regional change
+S35	S6	Selected panels or variables	Common sequencing depths with changing or fixed sets of spots
+S36		Extended diagnostics only	Sensitivity of smoothed spatial contrasts to tissue selection and bandwidth
+S37		Extended diagnostics only	Marker thresholds and additional comparison transcripts
+S38	S3	Selected panels or variables	Individual capture groups contributing to the regional and distance comparisons
+S39	S4	Selected panels or variables	Selection of tissue and direction of complement changes
+S40	S6	Selected panels or variables	Changes in fractional ranks and after pooling regional counts
+S41	S7	Selected panels or variables	Paired changes of reference and descriptive differences between series
+S42		Extended diagnostics only	Paired astrocyte RiboTag and flow-through fractions
+S43		Extended diagnostics only	Local associations of C3 with the myeloid lipid score in neighboring spots
+S44		Extended diagnostics only	Lipid dye sorting, astrocyte RNA and spatial changes in complement transcripts
+S45	S4	Selected panels or variables	C4b ordering across 19 overlapping selection rules
+S46	S7	Selected panels or variables	Pan-myeloid balancing between adjacent and farther outer bands
+S47		Extended diagnostics only	Complement and myeloid lipid RNA at spinal lesion borders
+S48		Extended diagnostics only	Changes in RNA gradients with distance from the inferred lesion core
