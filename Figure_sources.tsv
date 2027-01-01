@@ -1,46 +1,57 @@
-figure	description	source_from_project_root	rows	drawing_script
-1	Complement transcripts at the lesion border	tables/tissue.tsv	23456	src/r11.py
-1	Complement transcripts at the lesion border	external/results/GSE195783_spots.tsv	7514	src/r11.py
-1	Complement transcripts at the lesion border	external/results/mask_summary.tsv	32	src/r11.py
-1	Complement transcripts at the lesion border	tables/r9/map_scores.tsv	28472	src/r11.py
-1	Complement transcripts at the lesion border	tables/r10/c4map.tsv	28472	src/r11.py
-1	Complement transcripts at the lesion border	tables/r10/coenrichment.tsv	4	src/r11.py
-2	Changes in regional enrichment	tables/r10/rule_groups.tsv	13376	src/r11.py
-2	Changes in regional enrichment	tables/r10/regions.tsv	240	src/r11.py
-2	Changes in regional enrichment	tables/r10/rules.tsv	2622	src/r11.py
-2	Changes in regional enrichment	tables/r10/models.tsv	864	src/r11.py
-3	RiboTag fractions and myeloid context	tables/r9/IP_time.tsv	30	src/r11.py
-3	RiboTag fractions and myeloid context	tables/r9/fraction_summary.tsv	6	src/r11.py
-3	RiboTag fractions and myeloid context	tables/r10/rules.tsv	2622	src/r11.py
-3	RiboTag fractions and myeloid context	tables/r10/models.tsv	864	src/r11.py
-4	Tissue selection and equal weights	tables/r10/gate_split.tsv	608	src/r11.py
-4	Tissue selection and equal weights	tables/r10/matched_results.tsv	228	src/r11.py
-4	Tissue selection and equal weights	tables/r10/matched_direct.tsv	76	src/r11.py
-5	Reference bands and distance gradients	tables/r10/rules.tsv	2622	src/r11.py
-5	Reference bands and distance gradients	tables/r10/models.tsv	864	src/r11.py
-5	Reference bands and distance gradients	tables/r8/profiles.tsv	6496	src/r11.py
-6	Image-based axial localization	tables/r6/image_points.tsv	33415	src/r11.py
-6	Image-based axial localization	tables/r6/image_locations.tsv	108	src/r11.py
-6	Image-based axial localization	data/r6/photo.tsv	33941	src/r11.py
-6	Image-based axial localization	tables/r7/flank_reanalysis.tsv	48	src/r11.py
-6	Image-based axial localization	tables/r8/c1q_axial.tsv	24	src/r11.py
-S1	Injured crush sections	tables/tissue.tsv	23456	src/r11.py
-S1	Injured crush sections	data/local/mask.tsv	36	src/r11.py
-S2	Hemisection arrays	external/results/GSE195783_spots.tsv	7514	src/r11.py
-S2	Hemisection arrays	external/results/GSE195783_regions.tsv	4	src/r11.py
-S2	Hemisection arrays	external/results/GSE195783_flow.tsv	4	src/r11.py
-S2	Hemisection arrays	external/results/GSE195783_qc_archives.tsv	4	src/r11.py
-S3	Subunits and group estimates	tables/r8/subunit_models.tsv	66	src/r11.py
-S3	Subunits and group estimates	tables/r8/subunit_groups.tsv	30	src/r11.py
-S4	C4b and the selection rules	tables/r9/all_rules.tsv	304	src/r11.py
-S4	C4b and the selection rules	tables/r10/c4_rules.tsv	38	src/r11.py
-S5	Axial origins and core exclusion	tables/r6/image_locations.tsv	108	src/r11.py
-S5	Axial origins and core exclusion	tables/r7/flank_reanalysis.tsv	48	src/r11.py
-S5	Axial origins and core exclusion	tables/r7/high_exclusion.tsv	6	src/r11.py
-S6	Depth and expression scale	tables/r8/all_depth.tsv	224	src/r11.py
-S6	Depth and expression scale	tables/r8/common_support.tsv	140	src/r11.py
-S6	Depth and expression scale	tables/r9/contrasts.tsv	568	src/r11.py
-S7	Adjacent and farther reference bands	tables/r9/band_differences.tsv	176	src/r11.py
-S7	Adjacent and farther reference bands	tables/r10/pan_direct.tsv	304	src/r11.py
-S8	Whole-transcriptome context	tables/r4/all_omissions.tsv	288	src/r11.py
-S8	Whole-transcriptome context	tables/r4/ranks.tsv	28149	src/r11.py
+figure	description	source_from_project_root	rows	drawing_script	sha256
+1	Complement transcripts at the lesion border	tables/tissue.tsv	23456	src/r12.py	3fc9bacfe6e730ab4226a8f47b8d7f348621eb7669a6a3686c77e5ef91fe3d63
+1	Complement transcripts at the lesion border	external/results/GSE195783_spots.tsv	7514	src/r12.py	14227e300b8dadc5ebbbd0688075af9a6e339e9ca633b2afeb3beca4d4d3a920
+1	Complement transcripts at the lesion border	external/results/mask_summary.tsv	32	src/r12.py	cfef12982de6b291316161e5060be757ba7776dd80ec51444ed1a10112d8caae
+1	Complement transcripts at the lesion border	tables/r9/map_scores.tsv	28472	src/r12.py	79c8ecf69a043450f312418976a59a41114e5ca3e9f06d13c972c04b1b7ff48f
+1	Complement transcripts at the lesion border	tables/r10/c4map.tsv	28472	src/r12.py	18472b7d124493f7686edf27e283b7d8452898d42e428dbabf0e221c28ecf59c
+1	Complement transcripts at the lesion border	tables/r10/coenrichment.tsv	4	src/r12.py	8a3545b850692349b39fcc5fb6ca970640b9c0ca83ba2f44d9523ca85c4c8e11
+2	Changes in regional enrichment	tables/r10/rule_groups.tsv	13376	src/r12.py	255e07f0b597a5a3a0dab490f2acb81a59cd280326eec9d12bce5a8710ea1c42
+2	Changes in regional enrichment	tables/r10/regions.tsv	240	src/r12.py	4db2dddbe622da2866c1c99377a2eaedb04ce4423e5e5d45ba97102625ebff0d
+2	Changes in regional enrichment	tables/r10/rules.tsv	2622	src/r12.py	6473ed69935ce6585e725a7d01ef00da0578623c9318fc0899e781a4a129618b
+2	Changes in regional enrichment	tables/r10/models.tsv	864	src/r12.py	2418f03115d748adf06c0fcc381a6a0419f465a0c5619e71c0ae30bdfbf27baf
+2	Changes in regional enrichment	tables/r10/unit_contrasts.tsv	35	src/r12.py	515fa0accbf2627e1b1fd422ab9e4250737ab7e0f62074e6d769da9557ecf4a6
+3	RiboTag fractions and myeloid context	tables/r9/IP_time.tsv	30	src/r12.py	d6b8b562e17231999362b5224eb5d7cf3888e2d6db242c1feb826196da969ce0
+3	RiboTag fractions and myeloid context	tables/r9/fraction_summary.tsv	6	src/r12.py	f5e26030fb6c9495e2050ecc40297c375ed64f3ca3e1577717b4a1893d2d6207
+3	RiboTag fractions and myeloid context	tables/r10/rules.tsv	2622	src/r12.py	6473ed69935ce6585e725a7d01ef00da0578623c9318fc0899e781a4a129618b
+3	RiboTag fractions and myeloid context	tables/r10/models.tsv	864	src/r12.py	2418f03115d748adf06c0fcc381a6a0419f465a0c5619e71c0ae30bdfbf27baf
+3	RiboTag fractions and myeloid context	tables/r9/fraction_pairs.tsv	168	src/r12.py	f03b13ba2bca44f9a310a65e7ce93dccdb5c95b2cf14d9790ce5588a97e523c7
+3	RiboTag fractions and myeloid context	tables/tissue.tsv	23456	src/r12.py	3fc9bacfe6e730ab4226a8f47b8d7f348621eb7669a6a3686c77e5ef91fe3d63
+3	RiboTag fractions and myeloid context	tables/r9/map_scores.tsv	28472	src/r12.py	79c8ecf69a043450f312418976a59a41114e5ca3e9f06d13c972c04b1b7ff48f
+3	RiboTag fractions and myeloid context	spatial_examples.tsv	2664	src/r12.py	aab7faf20fd6b166ffefbc071b521ecedc52adbcea87bdbc7614b74ed61bddc6
+4	Tissue selection and equal weights	tables/r10/gate_split.tsv	608	src/r12.py	a577fab3ab9399221867662dc2d46a8e533a5a70bd4357a7b49df23e6c331ae8
+4	Tissue selection and equal weights	tables/r10/matched_results.tsv	228	src/r12.py	7ea0410e06784c77218650a0666ec81bb48a313ae20a0dc91a10c313c9533d0d
+4	Tissue selection and equal weights	tables/r10/matched_direct.tsv	76	src/r12.py	576a556efc8e4a5a74244274c16a8736448b8dc5909519c73c4854f66949683d
+4	Tissue selection and equal weights	tables/tissue.tsv	23456	src/r12.py	3fc9bacfe6e730ab4226a8f47b8d7f348621eb7669a6a3686c77e5ef91fe3d63
+4	Tissue selection and equal weights	spatial_examples.tsv	2664	src/r12.py	aab7faf20fd6b166ffefbc071b521ecedc52adbcea87bdbc7614b74ed61bddc6
+4	Tissue selection and equal weights	tables/r10/matched_mass.tsv	420	src/r12.py	4e59256cb1d5a2226d48642e20d72490606de652aebc5ea179beaf048099ef41
+5	Reference bands and distance gradients	tables/r10/rules.tsv	2622	src/r12.py	6473ed69935ce6585e725a7d01ef00da0578623c9318fc0899e781a4a129618b
+5	Reference bands and distance gradients	tables/r10/models.tsv	864	src/r12.py	2418f03115d748adf06c0fcc381a6a0419f465a0c5619e71c0ae30bdfbf27baf
+5	Reference bands and distance gradients	tables/r8/profiles.tsv	6496	src/r12.py	b317cb5d2aa6265e0246be6e80e0693a8445bef59d57b3f6f28804da3db311e4
+5	Reference bands and distance gradients	tables/tissue.tsv	23456	src/r12.py	3fc9bacfe6e730ab4226a8f47b8d7f348621eb7669a6a3686c77e5ef91fe3d63
+5	Reference bands and distance gradients	external/results/GSE195783_spots.tsv	7514	src/r12.py	14227e300b8dadc5ebbbd0688075af9a6e339e9ca633b2afeb3beca4d4d3a920
+5	Reference bands and distance gradients	spatial_examples.tsv	2664	src/r12.py	aab7faf20fd6b166ffefbc071b521ecedc52adbcea87bdbc7614b74ed61bddc6
+6	Image-based axial localization	tables/r6/image_points.tsv	33415	src/r12.py	115a750ac8fb3fecbc362af807a296b36baa79dacef090143865f1e8917573bf
+6	Image-based axial localization	tables/r6/image_locations.tsv	108	src/r12.py	b89bb26d324ed3b6c9962ad2c55dbe2c836687b668b6b1c3e35d57dea0580d1e
+6	Image-based axial localization	data/r6/photo.tsv	33941	src/r12.py	095d8519885e965f42a1309b4522f10caaad3c930a955dc0a6ba172a33e06621
+6	Image-based axial localization	tables/r7/flank_reanalysis.tsv	48	src/r12.py	5a9912066e9beefb76ccfb140251ed9fbde4f3c3af7e8731c22028091de2c4b3
+6	Image-based axial localization	tables/r8/c1q_axial.tsv	24	src/r12.py	54a3b7b56e56c7f6d4aae21a903bf3cf7fc8d3e24cc0948b23ad6bc54d786ae5
+S1	Injured crush sections	tables/tissue.tsv	23456	src/r12.py	3fc9bacfe6e730ab4226a8f47b8d7f348621eb7669a6a3686c77e5ef91fe3d63
+S1	Injured crush sections	data/local/mask.tsv	36	src/r12.py	c0f363a72f356596dd46bea5f185a9c9c4c5856c241a519b8f7a8a8fed0b7192
+S2	Hemisection arrays	external/results/GSE195783_spots.tsv	7514	src/r12.py	14227e300b8dadc5ebbbd0688075af9a6e339e9ca633b2afeb3beca4d4d3a920
+S2	Hemisection arrays	external/results/GSE195783_regions.tsv	4	src/r12.py	55c2c85fb0df5124141b921dc9a010e0cc774872c5bcfc06def3fefe5f7ab054
+S2	Hemisection arrays	external/results/GSE195783_flow.tsv	4	src/r12.py	c343c76f4f504212408916af3fb4ea33b1fd17c65a0fa8c03d0afa92b3873135
+S2	Hemisection arrays	external/results/GSE195783_qc_archives.tsv	4	src/r12.py	ec243920a396960ea4c67e5490f959ee527b6ae25184815d73466b022aca07a7
+S3	Subunits and group estimates	tables/r8/subunit_models.tsv	66	src/r12.py	14cf8a5afb1149386c3d8a7bd1264f4f48d85203fe96d9622641a5f4b2a05fdd
+S3	Subunits and group estimates	tables/r8/subunit_groups.tsv	30	src/r12.py	f8b82ba44039e04ee51e974c9fc950442a03c5379b3df6bbb8829cfef27a3411
+S4	C4b and the selection rules	tables/r9/all_rules.tsv	304	src/r12.py	7c862a860339d08f39ad78509f38729f38528cacb8d0fad1fb9165a83e180462
+S4	C4b and the selection rules	tables/r10/c4_rules.tsv	38	src/r12.py	232457658cba4dd20892149d40b53e61555e7668e5011015db37237ef8ec7617
+S5	Axial origins and core exclusion	tables/r6/image_locations.tsv	108	src/r12.py	b89bb26d324ed3b6c9962ad2c55dbe2c836687b668b6b1c3e35d57dea0580d1e
+S5	Axial origins and core exclusion	tables/r7/flank_reanalysis.tsv	48	src/r12.py	5a9912066e9beefb76ccfb140251ed9fbde4f3c3af7e8731c22028091de2c4b3
+S5	Axial origins and core exclusion	tables/r7/high_exclusion.tsv	6	src/r12.py	de3c83c63aa9742cc4f12bd67c94bba1f762b885c986a72c74e7b951c2024a3c
+S6	Depth and expression scale	tables/r8/all_depth.tsv	224	src/r12.py	ff9bb6f123a5c80d73ee3d4651dd189d87dcb23a3df5c2fb523be8d0cd8b0ce5
+S6	Depth and expression scale	tables/r8/common_support.tsv	140	src/r12.py	8fbe088e6678b86a475b7eb4eca44a1b6fb6a89d8202969735d2e037b1f4ce7e
+S6	Depth and expression scale	tables/r9/contrasts.tsv	568	src/r12.py	dbe9963cbc952dfc72519d941ad82a31b94fca1fc40a8f36c82ded44ab6e471d
+S7	Adjacent and farther reference bands	tables/r9/band_differences.tsv	176	src/r12.py	c879dc15dac4cd44633bc43a9f6eb7caec2f1c90ecc25ca2da410037d920f360
+S7	Adjacent and farther reference bands	tables/r10/pan_direct.tsv	304	src/r12.py	358fdd50ccbcabbe16e997b278f8f37ef276dceb57c8234d2427b700772afcad
+S8	Whole-transcriptome context	tables/r4/all_omissions.tsv	288	src/r12.py	7f07e2757386eedffa2e5655c9655d1f7ff6db37697a578f59c70366a8ad4c0f
+S8	Whole-transcriptome context	tables/r4/ranks.tsv	28149	src/r12.py	4fdbcc06d09651b494ddc099a1bdc67210ad6620dddba86d75219af261059903

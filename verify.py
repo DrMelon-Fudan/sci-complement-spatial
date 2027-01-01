@@ -1,4 +1,4 @@
-"""Compare the outputs of run_analysis.sh with the archived R11 results."""
+"""Compare the outputs of run_analysis.sh with the archived R12 results."""
 from pathlib import Path
 from hashlib import sha256
 import argparse
@@ -19,8 +19,8 @@ def main():
     tables = rows(dataset / "Inventory.tsv")
     paths = rows(dataset / "Source_paths.tsv")
     sources = rows(dataset / "Tables/S12_Figure_sources.tsv")
-    if (len(tables), len(paths), len(sources)) != (242, 239, 45):
-        sys.exit("Unexpected inventory sizes. Use the v1.1.0 archives together.")
+    if (len(tables), len(paths), len(sources)) != (243, 240, 56):
+        sys.exit("Unexpected inventory sizes. Use the v1.2.0 archives together.")
     for row in tables:
         path = dataset / "Tables" / row["file"]
         if not path.is_file() or len(path.read_bytes().splitlines()) - 1 != int(row["rows_excluding_header"]):
@@ -32,13 +32,13 @@ def main():
             failures.append(f"Byte mismatch or missing file at {path}")
     for row in sources:
         src = code / row["source_from_project_root"]
-        if not src.is_file() or len(src.read_bytes().splitlines()) - 1 != int(row["rows"]):
+        if not src.is_file() or sha256(src.read_bytes()).hexdigest() != row["sha256"] or len(src.read_bytes().splitlines()) - 1 != int(row["rows"]):
             failures.append(f"Unexpected figure source at {src}")
     ids = [str(i) for i in range(1, 7)] + [f"S{i}" for i in range(1, 9)]
     if {r["figure"] for r in sources} != set(ids):
         failures.append("Figure source coverage differs from the expected 14 figures")
     for key in ids:
-        path = code / "paper" / f"Figure_{key}.pdf"
+        path = code / "paper" / ("Supplement" if key.startswith("S") else "Main") / f"Figure_{key}.pdf"
         if not path.is_file() or not path.read_bytes().startswith(b"%PDF-"):
             failures.append(f"Missing PDF or invalid header at {path}")
     legacy = rows(dataset / "Archive_figure_sources.tsv")
@@ -51,7 +51,7 @@ def main():
             failures.append("Missing archive diagnostic " + row["figure"])
     if failures:
         sys.exit("\n".join(failures))
-    print("Verified 242 inventory entries, 239 byte-identical mapped tables, 45 source rows and 14 PDF headers.")
+    print("Verified 243 inventory entries, 240 byte-identical mapped tables, 56 source rows and 14 PDF headers.")
 
 if __name__ == "__main__":
     main()

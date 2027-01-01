@@ -238,3 +238,4 @@ Tables/S38c_depth.tsv	tables/r10/depth.tsv
 Tables/S38d_model_and_depth.tsv	tables/r10/model_and_depth.tsv
 Tables/S38e_grid.tsv	tables/r10/grid.tsv
 Tables/S38f_fractions.tsv	tables/r10/fractions.tsv
+Tables/S12b_Plot_values.tsv	paper/Review/plot_values.tsv
